@@ -2,7 +2,6 @@
 
 See [template guidelines](Template-Guidelines)
 
-* [SPiCT](SPiCT)
 * [a4a](a4a)
 * [AMSY](AMSY)
 * [CMSY](CMSY)
@@ -16,6 +15,7 @@ See [template guidelines](Template-Guidelines)
 * [LIME](LIME)
 * [MAGD](MAGD)
 * [SAM](SAM)
+* [SPiCT](SPiCT)
 * [SPiCT](SPiCT)
 * [SSS](SSS)
 * [Stock Synthesis](Stock-Synthesis)

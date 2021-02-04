@@ -1,1 +1,3 @@
-Welcome to the wgm wiki!
+# GFCM Stock Assessment Catalogue
+
+* [SPiCT](SPiCT)

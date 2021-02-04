@@ -1,61 +1,81 @@
-Model name
-History - first released, most recent version
-Primary developer(s) - current maintainer
-Example species
-Data - in addition to catches in tonnes
-Fitting method - likelihood, ADMB/TMB, MCMC
-Uncertainty quantification - delta method, bootstrap, MCMC
-Settings - main settings that require expert judgement: data weighting, priors,
-           spline knots, shrinkage factor
-Package - how is the software run, where is it available
-Open source
-Features - plots, reference points, forecast, retro
-Reproducibility - one script, many files
-Simulation evaluation - publications
-Primary reference(s)
+# SPiCT
 
---------------------------------------------------------------------------------
+---
 
-Catches in tonnes
-Weight at age, maturity at age
-Biomass index
-Age composition
-Length frequencies
-Depletion information
+## 1 Model information
 
---------------------------------------------------------------------------------
+### 1.1 Website(s)
 
-Natural mortality - can it vary by age or time
-Selectivity - parametric, non-parametric, splines, same as maturity
-Composition likelihood - multinomial, robust normal for props, Dirichlet
-                         multinomial
-Parameters estimated - M, selectivity, F matrix, recruitment, initial age
-                       structure, index catchability, S-R relationship, von
-                       Bertalanffy parameters, time-varying parameters, terminal
-                       population, ratio of F[maxAge]/F[maxAge-1], Fmsy, MSY,
-                       initial biomass, r, K, Pella-Tomlinson shape, Fmsy/M,
-Multiple fleets, multiple biomass indices, missing years
+### 1.2 Software format, operating systems supported
 
---------------------------------------------------------------------------------
+### 1.3 Access to source code
 
-User manual, example datasets
-Annual time commitment to maintenance and development in months
+### 1.4 Authors and current maintainer
 
---------------------------------------------------------------------------------
+### 1.5 Example species
 
-Time to run model
-MSE features
+---
 
---------------------------------------------------------------------------------
+## 2 Data and statistical approach
 
-Uses, limitations, expectations
+### 2.1 Input data
 
-Pros and cons
-Strengths and weaknesses
+### 2.2 Estimable parameters
 
-Caveats
+### 2.3 Statistical method to fit model
 
---------------------------------------------------------------------------------
+### 2.4 Statistical method to calculate confidence intervals
 
-Level of expertise required
-(how many workshop days to become fully proficient)
+### 2.5 Typical computational time to run model
+
+---
+
+## 3 Expertise
+
+### 3.1 Settings that require expert judgement
+
+### 3.2 Level of expertise required
+
+---
+
+## 4 Features
+
+### 4.1 Plots
+
+### 4.2 Reference points
+
+### 4.3 Forecast
+
+### 4.4 Retrospective analysis / hindcasting
+
+### 4.5 Reproducibility
+
+### 4.6 Other helpful features
+
+---
+
+## 5 Documentation
+
+### 5.1 User documentation
+
+### 5.2 Worked examples
+
+### 5.3 Primary reference(s)
+
+### 5.4 Simulation evaluations
+
+---
+
+## 6 Commentary
+
+### 6.1 Uses
+
+### 6.2 Limitations
+
+### 6.3 Expectations
+
+### 6.4 Strengths
+
+### 6.5 Weaknesses
+
+### 6.6 Caveats

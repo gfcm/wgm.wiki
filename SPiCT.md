@@ -32,9 +32,11 @@
 
 ## 3 Expertise
 
-### 3.1 Settings that require expert judgement
+### 3.1 Parameter bounds or priors
 
-### 3.2 Level of expertise required
+### 3.2 Settings that require expert judgement
+
+### 3.3 Level of expertise required
 
 ---
 

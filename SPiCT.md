@@ -46,19 +46,21 @@
 
 ## 4 Features
 
-### 4.1 Plots
+### 4.1 Model dimensions
 
-### 4.2 Reference points
+### 4.2 Plots
 
-### 4.3 Forecast
+### 4.3 Reference points
 
-### 4.4 Retrospective analysis / hindcasting
+### 4.4 Forecast
 
-### 4.5 Simulation
+### 4.5 Retrospective analysis / hindcasting
 
-### 4.6 Reproducibility
+### 4.6 Simulation
 
-### 4.7 Other helpful features
+### 4.7 Reproducibility
+
+### 4.8 Other helpful features
 
 ---
 

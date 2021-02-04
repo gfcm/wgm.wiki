@@ -130,8 +130,9 @@ What to cite when using this model.
 
 ### 5.4 Simulation evaluations
 
-Publications that evaluate estimation performance with simulated data. This
-helps to verify and quantify the statistical properties of the model.
+Publications that evaluate estimation performance with simulated data,
+quantifying bias, etc. Simulation evaluations are the accepted way to verify and
+quantify the statistical properties of the model.
 
 ---
 

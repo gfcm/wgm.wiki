@@ -1,4 +1,4 @@
-# SPiCT
+# Model Name
 
 ---
 

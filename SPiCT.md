@@ -1,5 +1,7 @@
 # SPiCT
 
+*Surplus Production model in Continuous Time*
+
 ---
 
 ## 1 Model information

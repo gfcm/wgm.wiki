@@ -48,19 +48,21 @@
 
 ### 4.1 Model dimensions
 
-### 4.2 Plots
+### 4.2 Estimated time series
 
-### 4.3 Reference points
+### 4.3 Plots
 
-### 4.4 Forecast
+### 4.4 Reference points
 
-### 4.5 Retrospective analysis / hindcasting
+### 4.5 Forecast
 
-### 4.6 Simulation
+### 4.6 Retrospective analysis / hindcasting
 
-### 4.7 Reproducibility
+### 4.7 Simulation
 
-### 4.8 Other helpful features
+### 4.8 Reproducibility
+
+### 4.9 Other helpful features
 
 ---
 

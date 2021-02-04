@@ -20,13 +20,17 @@
 
 ### 2.1 Input data
 
-### 2.2 Estimable parameters
+### 2.2 Data fitted by the model
 
-### 2.3 Statistical method to fit model
+### 2.3 Estimable parameters
 
-### 2.4 Statistical method to calculate confidence intervals
+### 2.4 Parameters typically fixed
 
-### 2.5 Typical computational time to run model
+### 2.5 Statistical method to fit model
+
+### 2.6 Statistical method to calculate confidence intervals
+
+### 2.7 Typical computational time to run model
 
 ---
 
@@ -50,9 +54,11 @@
 
 ### 4.4 Retrospective analysis / hindcasting
 
-### 4.5 Reproducibility
+### 4.5 Simulation
 
-### 4.6 Other helpful features
+### 4.6 Reproducibility
+
+### 4.7 Other helpful features
 
 ---
 

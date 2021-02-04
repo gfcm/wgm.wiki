@@ -16,7 +16,8 @@ Is the full source code open and available online?
 
 ### 1.5 Example species
 
-Just a couple of examples, to give an idea.
+To give an idea whether the model is commonly used for demersals, pelagics, or
+other taxa, long-living, short-living, etc.
 
 ---
 

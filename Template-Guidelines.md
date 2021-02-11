@@ -1,19 +1,30 @@
-# Model name
+## 1 Model name
 
----
+Acronym and full name.
 
-## Species and GSA
+## 2 Description
 
-Species and GSA that this model has been used to assess.
+Briefly describe the model.
 
-## Current usage
+## 3 Data needs
 
-Is the use of this model being phased out in GFCM assessments?
+Input data that are used for this model in GFCM assessments.
 
-## Model input
+## 4 Outputs
 
-Input data that this model uses.
+Output from this model in GFCM assessments: time series, reference points, etc.
 
-## Model output
+## 5 Pros and cons
 
-Output from this model: which time series, reference points, etc.
+What are the pros and cons of using this model, with respect to what has been
+said in the GFCM working groups.
+
+## 6 Remarks
+
+For example, is the use of this model being phased out in GFCM assessments?
+
+## 7 Species and GSA
+
+Species and GSA that this model has been used to assess within GFCM.
+
+## 8 References

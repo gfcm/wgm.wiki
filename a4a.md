@@ -16,8 +16,8 @@ Output from this model in GFCM assessments: time series, reference points, etc.
 
 ### 5 Pros and cons
 
-What are the pros and cons of using this model, with respect to what has been
-said in the GFCM working groups.
+What are the pros and cons of using this model, with respect to the strengths
+and limitations identified by experts in the context of GFCM technical meetings.
 
 ### 6 Remarks
 
